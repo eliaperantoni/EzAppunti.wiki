@@ -1,0 +1,1 @@
+`> pyuic5 -x firstgui.ui -o firstgui.py`
