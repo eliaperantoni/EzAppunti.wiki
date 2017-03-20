@@ -10,6 +10,7 @@ EzAppunti is available for the following platforms:
 * [Web](http://ezappunti.royalwebhosting.net)
 
 ## How it works
+![](http://i.imgur.com/HTtnujc.png)
 Executable files:  
 * main.py
 * users.py
@@ -19,3 +20,6 @@ Lib files (Located under ./lib/ ):
 * updown.py
 * master.py
 * actions.py
+
+## Master
+![](http://i.imgur.com/M1MPcbe.png)
