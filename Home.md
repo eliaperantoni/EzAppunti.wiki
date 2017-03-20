@@ -21,5 +21,5 @@ Lib files (Located under ./lib/ ):
 * master.py
 * actions.py
 
-## Master
+## Files
 ![](http://i.imgur.com/M1MPcbe.png)
